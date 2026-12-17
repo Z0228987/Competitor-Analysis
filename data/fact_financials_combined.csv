@@ -1,66 +1,94 @@
 ﻿company,statement_type,period,item_code,item,item_en,value,currency
-Aumovio,BS,2025FY,BS_CA_AR,应收账款,Accounts Receivable,3153000000,EUR
-Aumovio,BS,2025FY,BS_CA_TOTAL_CURR_ASSE,流动资产总值,Total Current Assets,8065000000,EUR
-Aumovio,BS,2025FY,BS_CL_ACCO_PAYA,应付账款,Accounts Payable,3325000000,EUR
-Aumovio,BS,2025FY,BS_CL_TOTAL_CURR_LIAB,流动负债总额,Total Current Liabilities,5952000000,EUR
-Aumovio,BS,2025FY,BS_TOTAL_ASSETS,资产总值,Total Assets,17155000000,EUR
-Aumovio,BS,2025FY,BS_TOTAL_LIAB,负债合计(计算值),Total Liabilities (computed),7911000000,EUR
-Aumovio,CF,2025Q1,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,-501000000,EUR
-Aumovio,CF,2025Q1,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,204000000,EUR
-Aumovio,CF,2025Q1,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,101000000,EUR
-Aumovio,IS,2025Q1,IS_COGS,营业成本,Operating Costs,-3952000000,EUR
-Aumovio,IS,2025Q1,IS_COST_ADMI_EXPE,管理费用,Administrative Expenses,-113000000,EUR
-Aumovio,IS,2025Q1,IS_COST_RESE_DEVE_EXPE,研发费用,Research and Development Expenses,-928000000,EUR
-Aumovio,IS,2025Q1,IS_COST_SELL_EXPE,销售费用,Selling Expenses,-160000000,EUR
-Aumovio,IS,2025Q1,IS_GROSS_PROFIT,毛利,Gross Profit,853000000,EUR
-Aumovio,IS,2025Q1,IS_NP_PROF_CONT_OPER,净利润,Net Profit,-208000000,EUR
-Aumovio,IS,2025Q1,IS_OP,营业利润(对标A股口径，= EBIT + Financial result),Operating Profit (A-share comparable = EBIT + Financial result),-134000000,EUR
-Aumovio,IS,2025Q1,IS_REV,营业收入,Revenue,4805000000,EUR
-Aumovio,CF,2025Q2,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,-1251000000,EUR
-Aumovio,CF,2025Q2,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,1525000000,EUR
-Aumovio,CF,2025Q2,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,110000000,EUR
-Aumovio,IS,2025Q2,IS_COGS,营业成本,Operating Costs,-7804000000,EUR
-Aumovio,IS,2025Q2,IS_COST_ADMI_EXPE,管理费用,Administrative Expenses,-207000000,EUR
-Aumovio,IS,2025Q2,IS_COST_RESE_DEVE_EXPE,研发费用,Research and Development Expenses,-1713000000,EUR
-Aumovio,IS,2025Q2,IS_COST_SELL_EXPE,销售费用,Selling Expenses,-304000000,EUR
-Aumovio,IS,2025Q2,IS_GROSS_PROFIT,毛利,Gross Profit,1741000000,EUR
-Aumovio,IS,2025Q2,IS_NP_PROF_CONT_OPER,净利润,Net Profit,-212000000,EUR
-Aumovio,IS,2025Q2,IS_OP,营业利润(对标A股口径，= EBIT + Financial result),Operating Profit (A-share comparable = EBIT + Financial result),-95000000,EUR
-Aumovio,IS,2025Q2,IS_REV,营业收入,Revenue,9545000000,EUR
-Aumovio,BS,2026Q1,BS_CA_AR,应收账款,Accounts Receivable,3315000000,EUR
-Aumovio,BS,2026Q1,BS_CA_TOTAL_CURR_ASSE,流动资产总值,Total Current Assets,8291000000,EUR
-Aumovio,BS,2026Q1,BS_CL_ACCO_PAYA,应付账款,Accounts Payable,3414000000,EUR
-Aumovio,BS,2026Q1,BS_CL_TOTAL_CURR_LIAB,流动负债总额,Total Current Liabilities,6156000000,EUR
-Aumovio,BS,2026Q1,BS_TOTAL_ASSETS,资产总值,Total Assets,17258000000,EUR
-Aumovio,BS,2026Q1,BS_TOTAL_LIAB,负债合计(计算值),Total Liabilities (computed),8013000000,EUR
-Aumovio,CF,2026Q1,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,2000000,EUR
-Aumovio,CF,2026Q1,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,-76000000,EUR
-Aumovio,CF,2026Q1,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,81000000,EUR
-Aumovio,IS,2026Q1,IS_COGS,营业成本,Operating Costs,-3563000000,EUR
-Aumovio,IS,2026Q1,IS_COST_ADMI_EXPE,管理费用,Administrative Expenses,-107000000,EUR
-Aumovio,IS,2026Q1,IS_COST_RESE_DEVE_EXPE,研发费用,Research and Development Expenses,-832000000,EUR
-Aumovio,IS,2026Q1,IS_COST_SELL_EXPE,销售费用,Selling Expenses,-154000000,EUR
-Aumovio,IS,2026Q1,IS_GROSS_PROFIT,毛利,Gross Profit,842000000,EUR
-Aumovio,IS,2026Q1,IS_NP_PROF_CONT_OPER,净利润,Net Profit,-162000000,EUR
-Aumovio,IS,2026Q1,IS_OP,营业利润(对标A股口径，= EBIT + Financial result),Operating Profit (A-share comparable = EBIT + Financial result),-142000000,EUR
-Aumovio,IS,2026Q1,IS_REV,营业收入,Revenue,4404000000,EUR
-Aumovio,BS,2026Q2,BS_CA_AR,应收账款,Accounts Receivable,3181000000,EUR
-Aumovio,BS,2026Q2,BS_CA_TOTAL_CURR_ASSE,流动资产总值,Total Current Assets,7934000000,EUR
-Aumovio,BS,2026Q2,BS_CL_ACCO_PAYA,应付账款,Accounts Payable,3275000000,EUR
-Aumovio,BS,2026Q2,BS_CL_TOTAL_CURR_LIAB,流动负债总额,Total Current Liabilities,6010000000,EUR
-Aumovio,BS,2026Q2,BS_TOTAL_ASSETS,资产总值,Total Assets,16779000000,EUR
-Aumovio,BS,2026Q2,BS_TOTAL_LIAB,负债合计(计算值),Total Liabilities (computed),7898000000,EUR
-Aumovio,CF,2026Q2,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,-11000000,EUR
-Aumovio,CF,2026Q2,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,-170000000,EUR
-Aumovio,CF,2026Q2,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,4000000,EUR
-Aumovio,IS,2026Q2,IS_COGS,营业成本,Operating Costs,-7091000000,EUR
-Aumovio,IS,2026Q2,IS_COST_ADMI_EXPE,管理费用,Administrative Expenses,-200000000,EUR
-Aumovio,IS,2026Q2,IS_COST_RESE_DEVE_EXPE,研发费用,Research and Development Expenses,-1600000000,EUR
-Aumovio,IS,2026Q2,IS_COST_SELL_EXPE,销售费用,Selling Expenses,-315000000,EUR
-Aumovio,IS,2026Q2,IS_GROSS_PROFIT,毛利,Gross Profit,1558000000,EUR
-Aumovio,IS,2026Q2,IS_NP_PROF_CONT_OPER,净利润,Net Profit,-593000000,EUR
-Aumovio,IS,2026Q2,IS_OP,营业利润(对标A股口径，= EBIT + Financial result),Operating Profit (A-share comparable = EBIT + Financial result),-569000000,EUR
-Aumovio,IS,2026Q2,IS_REV,营业收入,Revenue,8649000000,EUR
+Aumovio,BS,2025FY,BS_CA_AR,应收账款,Accounts Receivable,3153000000.0,EUR
+Aumovio,BS,2025FY,BS_CA_TOTAL_CURR_ASSE,流动资产总值,Total Current Assets,8065000000.0,EUR
+Aumovio,BS,2025FY,BS_CL_ACCO_PAYA,应付账款,Accounts Payable,3325000000.0,EUR
+Aumovio,BS,2025FY,BS_CL_TOTAL_CURR_LIAB,流动负债总额,Total Current Liabilities,5952000000.0,EUR
+Aumovio,BS,2025FY,BS_TOTAL_ASSETS,资产总值,Total Assets,17155000000.0,EUR
+Aumovio,BS,2025FY,BS_TOTAL_LIAB,负债合计(计算值),Total Liabilities (computed),7911000000.0,EUR
+Aumovio,CF,2025Q1,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,-501000000.0,EUR
+Aumovio,CF,2025Q1,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,204000000.0,EUR
+Aumovio,CF,2025Q1,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,101000000.0,EUR
+Aumovio,IS,2025Q1,IS_COGS,营业成本,Operating Costs,-3952000000.0,EUR
+Aumovio,IS,2025Q1,IS_COST_ADMI_EXPE,管理费用,Administrative Expenses,-113000000.0,EUR
+Aumovio,IS,2025Q1,IS_COST_RESE_DEVE_EXPE,研发费用,Research and Development Expenses,-928000000.0,EUR
+Aumovio,IS,2025Q1,IS_COST_SELL_EXPE,销售费用,Selling Expenses,-160000000.0,EUR
+Aumovio,IS,2025Q1,IS_GROSS_PROFIT,毛利,Gross Profit,853000000.0,EUR
+Aumovio,IS,2025Q1,IS_NP_PROF_CONT_OPER,净利润,Net Profit,-208000000.0,EUR
+Aumovio,IS,2025Q1,IS_OP,营业利润(对标A股口径，= EBIT + Financial result),Operating Profit (A-share comparable = EBIT + Financial result),-134000000.0,EUR
+Aumovio,IS,2025Q1,IS_REV,营业收入,Revenue,4805000000.0,EUR
+Aumovio,CF,2025Q2,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,-1251000000.0,EUR
+Aumovio,CF,2025Q2,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,1525000000.0,EUR
+Aumovio,CF,2025Q2,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,110000000.0,EUR
+Aumovio,IS,2025Q2,IS_COGS,营业成本,Operating Costs,-7804000000.0,EUR
+Aumovio,IS,2025Q2,IS_COST_ADMI_EXPE,管理费用,Administrative Expenses,-207000000.0,EUR
+Aumovio,IS,2025Q2,IS_COST_RESE_DEVE_EXPE,研发费用,Research and Development Expenses,-1713000000.0,EUR
+Aumovio,IS,2025Q2,IS_COST_SELL_EXPE,销售费用,Selling Expenses,-304000000.0,EUR
+Aumovio,IS,2025Q2,IS_GROSS_PROFIT,毛利,Gross Profit,1741000000.0,EUR
+Aumovio,IS,2025Q2,IS_NP_PROF_CONT_OPER,净利润,Net Profit,-212000000.0,EUR
+Aumovio,IS,2025Q2,IS_OP,营业利润(对标A股口径，= EBIT + Financial result),Operating Profit (A-share comparable = EBIT + Financial result),-95000000.0,EUR
+Aumovio,IS,2025Q2,IS_REV,营业收入,Revenue,9545000000.0,EUR
+Aumovio,CF,2025Q3,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,-1497000000.0,EUR
+Aumovio,CF,2025Q3,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,1410000000.0,EUR
+Aumovio,CF,2025Q3,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,248000000.0,EUR
+Aumovio,IS,2025Q3,IS_COGS,营业成本,Operating Costs,-11390000000.0,EUR
+Aumovio,IS,2025Q3,IS_COST_ADMI_EXPE,管理费用,Administrative Expenses,-452000000.0,EUR
+Aumovio,IS,2025Q3,IS_COST_RESE_DEVE_EXPE,研发费用,Research and Development Expenses,-2434000000.0,EUR
+Aumovio,IS,2025Q3,IS_COST_SELL_EXPE,销售费用,Selling Expenses,-442000000.0,EUR
+Aumovio,IS,2025Q3,IS_GROSS_PROFIT,毛利,Gross Profit,2664000000.0,EUR
+Aumovio,IS,2025Q3,IS_NP_PROF_CONT_OPER,净利润,Net Profit,-223000000.0,EUR
+Aumovio,IS,2025Q3,IS_OP,营业利润(对标A股口径，= EBIT + Financial result),Operating Profit (A-share comparable = EBIT + Financial result),-98000000.0,EUR
+Aumovio,IS,2025Q3,IS_REV,营业收入,Revenue,14054000000.0,EUR
+Aumovio,BS,2026Q1,BS_CA_AR,应收账款,Accounts Receivable,3315000000.0,EUR
+Aumovio,BS,2026Q1,BS_CA_TOTAL_CURR_ASSE,流动资产总值,Total Current Assets,8291000000.0,EUR
+Aumovio,BS,2026Q1,BS_CL_ACCO_PAYA,应付账款,Accounts Payable,3414000000.0,EUR
+Aumovio,BS,2026Q1,BS_CL_TOTAL_CURR_LIAB,流动负债总额,Total Current Liabilities,6156000000.0,EUR
+Aumovio,BS,2026Q1,BS_TOTAL_ASSETS,资产总值,Total Assets,17258000000.0,EUR
+Aumovio,BS,2026Q1,BS_TOTAL_LIAB,负债合计(计算值),Total Liabilities (computed),8013000000.0,EUR
+Aumovio,CF,2026Q1,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,2000000.0,EUR
+Aumovio,CF,2026Q1,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,-76000000.0,EUR
+Aumovio,CF,2026Q1,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,81000000.0,EUR
+Aumovio,IS,2026Q1,IS_COGS,营业成本,Operating Costs,-3563000000.0,EUR
+Aumovio,IS,2026Q1,IS_COST_ADMI_EXPE,管理费用,Administrative Expenses,-107000000.0,EUR
+Aumovio,IS,2026Q1,IS_COST_RESE_DEVE_EXPE,研发费用,Research and Development Expenses,-832000000.0,EUR
+Aumovio,IS,2026Q1,IS_COST_SELL_EXPE,销售费用,Selling Expenses,-154000000.0,EUR
+Aumovio,IS,2026Q1,IS_GROSS_PROFIT,毛利,Gross Profit,842000000.0,EUR
+Aumovio,IS,2026Q1,IS_NP_PROF_CONT_OPER,净利润,Net Profit,-162000000.0,EUR
+Aumovio,IS,2026Q1,IS_OP,营业利润(对标A股口径，= EBIT + Financial result),Operating Profit (A-share comparable = EBIT + Financial result),-142000000.0,EUR
+Aumovio,IS,2026Q1,IS_REV,营业收入,Revenue,4404000000.0,EUR
+Aumovio,BS,2026Q2,BS_CA_AR,应收账款,Accounts Receivable,3181000000.0,EUR
+Aumovio,BS,2026Q2,BS_CA_TOTAL_CURR_ASSE,流动资产总值,Total Current Assets,7934000000.0,EUR
+Aumovio,BS,2026Q2,BS_CL_ACCO_PAYA,应付账款,Accounts Payable,3275000000.0,EUR
+Aumovio,BS,2026Q2,BS_CL_TOTAL_CURR_LIAB,流动负债总额,Total Current Liabilities,6010000000.0,EUR
+Aumovio,BS,2026Q2,BS_TOTAL_ASSETS,资产总值,Total Assets,16779000000.0,EUR
+Aumovio,BS,2026Q2,BS_TOTAL_LIAB,负债合计(计算值),Total Liabilities (computed),7898000000.0,EUR
+Aumovio,CF,2026Q2,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,-11000000.0,EUR
+Aumovio,CF,2026Q2,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,-170000000.0,EUR
+Aumovio,CF,2026Q2,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,4000000.0,EUR
+Aumovio,IS,2026Q2,IS_COGS,营业成本,Operating Costs,-7091000000.0,EUR
+Aumovio,IS,2026Q2,IS_COST_ADMI_EXPE,管理费用,Administrative Expenses,-200000000.0,EUR
+Aumovio,IS,2026Q2,IS_COST_RESE_DEVE_EXPE,研发费用,Research and Development Expenses,-1600000000.0,EUR
+Aumovio,IS,2026Q2,IS_COST_SELL_EXPE,销售费用,Selling Expenses,-315000000.0,EUR
+Aumovio,IS,2026Q2,IS_GROSS_PROFIT,毛利,Gross Profit,1558000000.0,EUR
+Aumovio,IS,2026Q2,IS_NP_PROF_CONT_OPER,净利润,Net Profit,-593000000.0,EUR
+Aumovio,IS,2026Q2,IS_OP,营业利润(对标A股口径，= EBIT + Financial result),Operating Profit (A-share comparable = EBIT + Financial result),-569000000.0,EUR
+Aumovio,IS,2026Q2,IS_REV,营业收入,Revenue,8649000000.0,EUR
+Aumovio,BS,2026Q3,BS_CA_AR,应收账款,Accounts Receivable,3032000000.0,EUR
+Aumovio,BS,2026Q3,BS_CA_TOTAL_CURR_ASSE,流动资产总值,Total Current Assets,7693000000.0,EUR
+Aumovio,BS,2026Q3,BS_CL_ACCO_PAYA,应付账款,Accounts Payable,3212000000.0,EUR
+Aumovio,BS,2026Q3,BS_CL_TOTAL_CURR_LIAB,流动负债总额,Total Current Liabilities,5825000000.0,EUR
+Aumovio,BS,2026Q3,BS_TOTAL_ASSETS,资产总值,Total Assets,16381000000.0,EUR
+Aumovio,BS,2026Q3,BS_TOTAL_LIAB,负债合计(计算值),Total Liabilities (computed),7423000000.0,EUR
+Aumovio,CF,2026Q3,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,-34000000.0,EUR
+Aumovio,CF,2026Q3,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,-355000000.0,EUR
+Aumovio,CF,2026Q3,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,4000000.0,EUR
+Aumovio,IS,2026Q3,IS_COGS,营业成本,Operating Costs,-10395000000.0,EUR
+Aumovio,IS,2026Q3,IS_COST_ADMI_EXPE,管理费用,Administrative Expenses,-295000000.0,EUR
+Aumovio,IS,2026Q3,IS_COST_RESE_DEVE_EXPE,研发费用,Research and Development Expenses,-2242000000.0,EUR
+Aumovio,IS,2026Q3,IS_COST_SELL_EXPE,销售费用,Selling Expenses,-464000000.0,EUR
+Aumovio,IS,2026Q3,IS_GROSS_PROFIT,毛利,Gross Profit,2224000000.0,EUR
+Aumovio,IS,2026Q3,IS_NP_PROF_CONT_OPER,净利润,Net Profit,-661000000.0,EUR
+Aumovio,IS,2026Q3,IS_OP,营业利润(对标A股口径，= EBIT + Financial result),Operating Profit (A-share comparable = EBIT + Financial result),-612000000.0,EUR
+Aumovio,IS,2026Q3,IS_REV,营业收入,Revenue,12619000000.0,EUR
 BTL,CF,2025Q1,CF_FIN_NET,筹资活动产生的现金流量净额,Net Cash from Financing Activities,52501961.91,CNY
 BTL,CF,2025Q1,CF_INV_NET,投资活动产生的现金流量净额,Net Cash from Investing Activities,-163404949.42,CNY
 BTL,CF,2025Q1,CF_OP_NET,经营活动产生的现金流量净额,Net Cash from Operating Activities,42295096.2,CNY
